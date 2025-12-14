@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F74144922EEE0E3000CF58A8 /* ARKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F74144912EEE0E3000CF58A8 /* ARKit.framework */; };
+		F74144942EEE0E3A00CF58A8 /* RealityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F74144932EEE0E3A00CF58A8 /* RealityKit.framework */; };
+		F74144962EEE0E4300CF58A8 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F74144952EEE0E4300CF58A8 /* AVFoundation.framework */; };
+		F74144982EEE0E4C00CF58A8 /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F74144972EEE0E4C00CF58A8 /* Speech.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		F741447D2EEE084000CF58A8 /* LectureTranscriber.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LectureTranscriber.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F74144912EEE0E3000CF58A8 /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ARKit.framework; path = System/Library/Frameworks/ARKit.framework; sourceTree = SDKROOT; };
+		F74144932EEE0E3A00CF58A8 /* RealityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RealityKit.framework; path = System/Library/Frameworks/RealityKit.framework; sourceTree = SDKROOT; };
+		F74144952EEE0E4300CF58A8 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		F74144972EEE0E4C00CF58A8 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +34,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F74144982EEE0E4C00CF58A8 /* Speech.framework in Frameworks */,
+				F74144942EEE0E3A00CF58A8 /* RealityKit.framework in Frameworks */,
+				F74144922EEE0E3000CF58A8 /* ARKit.framework in Frameworks */,
+				F74144962EEE0E4300CF58A8 /* AVFoundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +48,7 @@
 			isa = PBXGroup;
 			children = (
 				F741447F2EEE084000CF58A8 /* LectureTranscriber */,
+				F74144902EEE0E3000CF58A8 /* Frameworks */,
 				F741447E2EEE084000CF58A8 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +59,17 @@
 				F741447D2EEE084000CF58A8 /* LectureTranscriber.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F74144902EEE0E3000CF58A8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F74144972EEE0E4C00CF58A8 /* Speech.framework */,
+				F74144952EEE0E4300CF58A8 /* AVFoundation.framework */,
+				F74144932EEE0E3A00CF58A8 /* RealityKit.framework */,
+				F74144912EEE0E3000CF58A8 /* ARKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -256,11 +283,15 @@
 				DEVELOPMENT_TEAM = 33R6S632GV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access for AR display";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need microphone access to transcribe lectures";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We need speech recognition for voice commands";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +319,15 @@
 				DEVELOPMENT_TEAM = 33R6S632GV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access for AR display";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need microphone access to transcribe lectures";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We need speech recognition for voice commands";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
